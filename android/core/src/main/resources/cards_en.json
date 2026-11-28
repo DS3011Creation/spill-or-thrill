@@ -1,0 +1,5212 @@
+[
+  {
+    "id": "truth-001",
+    "text": "{name}, what is the most embarrassing song on your playlist?",
+    "category": "truth",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-002",
+    "text": "What is a food combination you love that others find weird?",
+    "category": "truth",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-003",
+    "text": "{name}, what is the silliest thing you have ever been afraid of?",
+    "category": "truth",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-004",
+    "text": "Which app do you waste the most time on?",
+    "category": "truth",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-005",
+    "text": "{name}, what was your worst haircut or fashion choice?",
+    "category": "truth",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-006",
+    "text": "What is a movie everyone loves that you secretly dislike?",
+    "category": "truth",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-007",
+    "text": "{name}, what is the longest you have gone without washing a particular item of clothing?",
+    "category": "truth",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-008",
+    "text": "What is your most useless talent?",
+    "category": "truth",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-009",
+    "text": "{name}, what is the most awkward first impression someone has had of you?",
+    "category": "truth",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-010",
+    "text": "What is the biggest lie you told to get out of plans?",
+    "category": "truth",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-011",
+    "text": "{name}, which person in this room would you trust most with a secret, and why?",
+    "category": "truth",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-012",
+    "text": "What is the most embarrassing thing in your search history that you would admit to?",
+    "category": "truth",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-013",
+    "text": "{name}, what is something you pretended to like just to fit in?",
+    "category": "truth",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-014",
+    "text": "What is the worst gift you have ever given or received?",
+    "category": "truth",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-015",
+    "text": "{name}, what is the pettiest reason you have stopped talking to someone?",
+    "category": "truth",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-016",
+    "text": "What is one thing you would change about how this group hangs out?",
+    "category": "truth",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-017",
+    "text": "{name}, what is the most cringe thing you did to impress someone?",
+    "category": "truth",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-018",
+    "text": "Which friend in this room would survive longest in a disaster movie, and who would go first?",
+    "category": "truth",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-019",
+    "text": "{name}, what is your most controversial opinion that you rarely share?",
+    "category": "truth",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-020",
+    "text": "What is a rule you break all the time and feel no guilt about?",
+    "category": "truth",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "dare-001",
+    "text": "{name}, do your best impression of {other} until your next turn.",
+    "category": "dare",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "dare-002",
+    "text": "Speak in a dramatic movie-trailer voice for the next two turns.",
+    "category": "dare",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "dare-003",
+    "text": "Do ten jumping jacks while reciting the alphabet.",
+    "category": "dare",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe",
+    "timerSeconds": 30
+  },
+  {
+    "id": "dare-004",
+    "text": "Show the group the last photo in your gallery, or skip if you prefer.",
+    "category": "dare",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "dare-005",
+    "text": "{name}, invent a handshake with {other} and perform it together.",
+    "category": "dare",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "dare-006",
+    "text": "Balance a spoon on your nose for ten seconds.",
+    "category": "dare",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe",
+    "timerSeconds": 10
+  },
+  {
+    "id": "dare-007",
+    "text": "Everyone, give {name} a nickname they must use for the rest of the game.",
+    "category": "dare",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "dare-008",
+    "text": "Sing the chorus of a song of the group's choice, with full emotion.",
+    "category": "dare",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "dare-009",
+    "text": "Walk like a runway model across the room and back.",
+    "category": "dare",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "dare-010",
+    "text": "Do an interpretive dance of your morning routine.",
+    "category": "dare",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "dare-011",
+    "text": "Talk without moving your lips until your next turn.",
+    "category": "dare",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "dare-012",
+    "text": "{name}, perform a one-minute stand-up set about {other} (keep it kind).",
+    "category": "dare",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe",
+    "timerSeconds": 60
+  },
+  {
+    "id": "dare-013",
+    "text": "Act out a famous movie scene and let the group guess it.",
+    "category": "dare",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "dare-014",
+    "text": "Make up a rap about everyone in the room, one line each.",
+    "category": "dare",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "dare-015",
+    "text": "{other}, style {name}'s hair however you like.",
+    "category": "dare",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "dare-016",
+    "text": "Give a dramatic acceptance speech for an award you have not won.",
+    "category": "dare",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "wyr-001",
+    "text": "Would you rather only eat pizza forever or never eat pizza again?",
+    "category": "wyr",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe",
+    "pickA": 62
+  },
+  {
+    "id": "wyr-002",
+    "text": "{name}, would you rather always be ten minutes late or twenty minutes early?",
+    "category": "wyr",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe",
+    "pickA": 69
+  },
+  {
+    "id": "wyr-003",
+    "text": "Would you rather have no phone for a month or no friends' texts for a month?",
+    "category": "wyr",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe",
+    "pickA": 25
+  },
+  {
+    "id": "wyr-004",
+    "text": "Would you rather fight one horse-sized duck or a hundred duck-sized horses?",
+    "category": "wyr",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe",
+    "pickA": 57
+  },
+  {
+    "id": "wyr-005",
+    "text": "Would you rather have everyone read your messages or hear your thoughts for a day?",
+    "category": "wyr",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe",
+    "pickA": 55
+  },
+  {
+    "id": "wyr-006",
+    "text": "{name}, would you rather sing everything you say or dance everywhere you walk?",
+    "category": "wyr",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe",
+    "pickA": 75
+  },
+  {
+    "id": "wyr-007",
+    "text": "Would you rather lose your phone or lose your wallet for a week?",
+    "category": "wyr",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe",
+    "pickA": 57
+  },
+  {
+    "id": "wyr-008",
+    "text": "Would you rather be famous for something embarrassing or unknown for something great?",
+    "category": "wyr",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe",
+    "pickA": 24
+  },
+  {
+    "id": "wyr-009",
+    "text": "Would you rather give up music forever or give up movies forever?",
+    "category": "wyr",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe",
+    "pickA": 78
+  },
+  {
+    "id": "wyr-010",
+    "text": "Would you rather know the date you will die or the way you will die?",
+    "category": "wyr",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe",
+    "pickA": 28
+  },
+  {
+    "id": "wyr-011",
+    "text": "Would you rather always say what you think or never speak your mind?",
+    "category": "wyr",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe",
+    "pickA": 52
+  },
+  {
+    "id": "wyr-012",
+    "text": "{name}, would you rather relive your worst day or skip your best day?",
+    "category": "wyr",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe",
+    "pickA": 45
+  },
+  {
+    "id": "wyr-013",
+    "text": "Would you rather be the smartest person in the room or the funniest?",
+    "category": "wyr",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe",
+    "pickA": 26
+  },
+  {
+    "id": "wyr-014",
+    "text": "Would you rather have a rewind button or a pause button for your life?",
+    "category": "wyr",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe",
+    "pickA": 22
+  },
+  {
+    "id": "couple-001",
+    "text": "What is your favourite small thing your partner does without noticing?",
+    "category": "couple",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "couple-002",
+    "text": "Plan your perfect lazy Sunday together in one minute.",
+    "category": "couple",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "couple-003",
+    "text": "What song reminds you most of your partner?",
+    "category": "couple",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "couple-004",
+    "text": "Recreate your first meeting as dramatically as possible.",
+    "category": "couple",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "couple-005",
+    "text": "What is one thing you want to try together this year?",
+    "category": "couple",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "couple-006",
+    "text": "What is a habit of your partner's you secretly find adorable?",
+    "category": "couple",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "couple-007",
+    "text": "Guess your partner's go-to comfort food. Score if you are right.",
+    "category": "couple",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "couple-008",
+    "text": "Give your partner a compliment that is not about looks.",
+    "category": "couple",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "couple-009",
+    "text": "What is one small thing your partner could do to make your week better?",
+    "category": "couple",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "couple-010",
+    "text": "Describe your partner in exactly three words and explain each.",
+    "category": "couple",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "couple-011",
+    "text": "What is the funniest argument you two have ever had over nothing?",
+    "category": "couple",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "couple-012",
+    "text": "Plan a surprise date for your partner and pitch it in thirty seconds.",
+    "category": "couple",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-021",
+    "text": "{name}, what is the weirdest thing you have ever eaten and actually enjoyed?",
+    "category": "truth",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-022",
+    "text": "Which cartoon character do you relate to the most?",
+    "category": "truth",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-023",
+    "text": "{name}, what is a childhood nickname you secretly liked?",
+    "category": "truth",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-024",
+    "text": "What is the most random thing you have ever Googled?",
+    "category": "truth",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-025",
+    "text": "{name}, what is a skill you wish you could learn overnight?",
+    "category": "truth",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-026",
+    "text": "What is your go-to karaoke song?",
+    "category": "truth",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-027",
+    "text": "{name}, what is the worst gift you have ever received?",
+    "category": "truth",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-028",
+    "text": "What is a trend you followed and now regret?",
+    "category": "truth",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-029",
+    "text": "{name}, what is your most-used emoji, and why?",
+    "category": "truth",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-030",
+    "text": "What is the silliest thing you have cried over?",
+    "category": "truth",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-031",
+    "text": "{name}, what is a food you refuse to share?",
+    "category": "truth",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-032",
+    "text": "Which holiday or festival is your absolute favourite and why?",
+    "category": "truth",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-033",
+    "text": "{name}, what is the funniest thing you have said in your sleep, or been told you said?",
+    "category": "truth",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-034",
+    "text": "What was your favourite show as a kid?",
+    "category": "truth",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-035",
+    "text": "{name}, what is something small that instantly improves your mood?",
+    "category": "truth",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-036",
+    "text": "What is the strangest dream you can remember?",
+    "category": "truth",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-037",
+    "text": "{name}, what is a word you always mispronounce?",
+    "category": "truth",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-038",
+    "text": "If you could have any superpower for just one day, what would you pick?",
+    "category": "truth",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-039",
+    "text": "{name}, what is the laziest thing you have done lately?",
+    "category": "truth",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-040",
+    "text": "What is a hobby you started and quit within a week?",
+    "category": "truth",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-041",
+    "text": "{name}, what is your guilty-pleasure TV show?",
+    "category": "truth",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-042",
+    "text": "What is the most useless thing you own?",
+    "category": "truth",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-043",
+    "text": "{name}, which snack could you eat every day for a month?",
+    "category": "truth",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-044",
+    "text": "What is a movie you have watched more than five times?",
+    "category": "truth",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-045",
+    "text": "{name}, what is the most embarrassing thing in your camera roll that you are willing to describe?",
+    "category": "truth",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-046",
+    "text": "What is the funniest autocorrect fail you have ever sent?",
+    "category": "truth",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-047",
+    "text": "{name}, who in this room do you think would be the worst roommate, and why?",
+    "category": "truth",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-048",
+    "text": "What is the biggest lie you told as a kid and got away with?",
+    "category": "truth",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-049",
+    "text": "{name}, what is the most embarrassing thing that has happened to you in public?",
+    "category": "truth",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-050",
+    "text": "What is the most awkward message you have sent to the wrong chat?",
+    "category": "truth",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-051",
+    "text": "{name}, what is a trait of yours that annoys people the most?",
+    "category": "truth",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-052",
+    "text": "Which person in this room do you think is the best dressed, and why?",
+    "category": "truth",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-053",
+    "text": "{name}, what is the pettiest thing you have ever done to win an argument?",
+    "category": "truth",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-054",
+    "text": "What is the most money you have wasted on something silly?",
+    "category": "truth",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-055",
+    "text": "{name}, what is the worst excuse you have used to get out of plans?",
+    "category": "truth",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-056",
+    "text": "What is something you pretended to be good at just to impress people?",
+    "category": "truth",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-057",
+    "text": "{name}, who here would you trust to plan a surprise party, and who would ruin it?",
+    "category": "truth",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-058",
+    "text": "What is the most ridiculous fight you have had with a sibling or friend?",
+    "category": "truth",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-059",
+    "text": "{name}, what is the worst date or outing idea you have ever had or heard of?",
+    "category": "truth",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-060",
+    "text": "What rumour about you was completely untrue but funny?",
+    "category": "truth",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-061",
+    "text": "{name}, what is your biggest irrational fear, and how do you handle it?",
+    "category": "truth",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-062",
+    "text": "What is something you do when nobody is watching that would surprise the group?",
+    "category": "truth",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-063",
+    "text": "{name}, which of your habits would your closest friends roast you for?",
+    "category": "truth",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-064",
+    "text": "What is the most embarrassing thing you have said in a meeting or class?",
+    "category": "truth",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-065",
+    "text": "{name}, what is the longest you have ever stalked someone's old posts by accident?",
+    "category": "truth",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-066",
+    "text": "What is a talent you pretend to have but really do not?",
+    "category": "truth",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-067",
+    "text": "{name}, what is the most dramatic reaction you have had to a small problem?",
+    "category": "truth",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-068",
+    "text": "Which friend in the group gives the worst advice, and what is the funniest example?",
+    "category": "truth",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-069",
+    "text": "{name}, what is the most unhinged thing you have done for a snack?",
+    "category": "truth",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-070",
+    "text": "What is a red flag you ignore in yourself?",
+    "category": "truth",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-071",
+    "text": "{name}, what would your search history title be if it were a movie?",
+    "category": "truth",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-072",
+    "text": "What is the funniest nickname someone has given you behind your back, if you know of one?",
+    "category": "truth",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-073",
+    "text": "{name}, what is the most overconfident moment you have ever had that went wrong?",
+    "category": "truth",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-074",
+    "text": "Who in this room would you swap lives with for a week, and why?",
+    "category": "truth",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-075",
+    "text": "{name}, what is the most outrageous thing you have done on a dare?",
+    "category": "truth",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-076",
+    "text": "What is the biggest dramatic exit you have made from a party or hangout?",
+    "category": "truth",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-077",
+    "text": "If this group were a reality show, what role would each person play?",
+    "category": "truth",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-078",
+    "text": "What is the most shameless thing you have done to get free stuff?",
+    "category": "truth",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-079",
+    "text": "{name}, what is the funniest way you have been caught lying?",
+    "category": "truth",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-080",
+    "text": "Which person here would you most want on your team in a heist, and which would get everyone caught?",
+    "category": "truth",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-081",
+    "text": "{name}, what is the wildest rumour you have heard about this group?",
+    "category": "truth",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-082",
+    "text": "What is the most ridiculous thing you have bought online at 2 a.m.?",
+    "category": "truth",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-083",
+    "text": "{name}, what is the worst fashion disaster you have worn out of the house?",
+    "category": "truth",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-084",
+    "text": "What is the biggest fib you have told on your resume or profile that you can laugh about now?",
+    "category": "truth",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-085",
+    "text": "{name}, what is the most chaotic thing you have ever done at a wedding or family function?",
+    "category": "truth",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-086",
+    "text": "Which of your friends would be the first to start a cult, and what would it be about?",
+    "category": "truth",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-087",
+    "text": "{name}, what is the most embarrassing thing you have done while trying to look cool?",
+    "category": "truth",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-088",
+    "text": "What is the biggest prank you have pulled or been the victim of?",
+    "category": "truth",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-089",
+    "text": "{name}, what is the most ridiculous argument you have won?",
+    "category": "truth",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-090",
+    "text": "Who in this room is most likely to become famous, and for what?",
+    "category": "truth",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-091",
+    "text": "{name}, what is the pettiest grudge you are still holding?",
+    "category": "truth",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-092",
+    "text": "What is the most outrageous thing you have said in a group chat that you wish you could unsend?",
+    "category": "truth",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-093",
+    "text": "{name}, what would you do if you were invisible for one hour, keeping it harmless?",
+    "category": "truth",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-094",
+    "text": "What is the cringiest thing you wrote or posted as a teenager?",
+    "category": "truth",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-095",
+    "text": "{name}, what is your most unpopular food opinion that would start a fight in this room?",
+    "category": "truth",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-096",
+    "text": "Who here has the most chaotic energy, and what is the best story to prove it?",
+    "category": "truth",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-097",
+    "text": "{name}, what is the funniest way you have embarrassed yourself in front of a crush's friends?",
+    "category": "truth",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-098",
+    "text": "What is the biggest secret talent you could show off right now if you had to?",
+    "category": "truth",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-099",
+    "text": "{name}, what is the most ridiculous thing you have argued about at 3 a.m.?",
+    "category": "truth",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "truth-100",
+    "text": "If you could swap talents with someone in this room for a day, who would you pick and why?",
+    "category": "truth",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "dare-017",
+    "text": "Speak in an accent of your choice until your next turn.",
+    "category": "dare",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "dare-018",
+    "text": "Do your best impression of a famous celebrity and let the group guess who it is.",
+    "category": "dare",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "dare-019",
+    "text": "Balance a coin on the back of your hand while walking across the room.",
+    "category": "dare",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "dare-020",
+    "text": "Sing the chorus of your favourite song with a fake opera voice.",
+    "category": "dare",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "dare-021",
+    "text": "Walk across the room like a runway model.",
+    "category": "dare",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "dare-022",
+    "text": "Say the alphabet backwards as fast as you can.",
+    "category": "dare",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "dare-023",
+    "text": "Do ten jumping jacks while telling a joke.",
+    "category": "dare",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "dare-024",
+    "text": "{name}, make up a short poem about {other}.",
+    "category": "dare",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "dare-025",
+    "text": "Act like a cat for the next two minutes.",
+    "category": "dare",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe",
+    "timerSeconds": 120
+  },
+  {
+    "id": "dare-026",
+    "text": "Do your best dance move from the last decade.",
+    "category": "dare",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "dare-027",
+    "text": "Tell a joke and keep a straight face while everyone else laughs.",
+    "category": "dare",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "dare-028",
+    "text": "Hold a plank for twenty seconds while the group counts down.",
+    "category": "dare",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe",
+    "timerSeconds": 20
+  },
+  {
+    "id": "dare-029",
+    "text": "{name}, draw a portrait of {other} with your eyes closed and show everyone.",
+    "category": "dare",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "dare-030",
+    "text": "Talk without using the letter \"e\" for thirty seconds.",
+    "category": "dare",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe",
+    "timerSeconds": 30
+  },
+  {
+    "id": "dare-031",
+    "text": "Mimic a news anchor reporting on something silly happening in the room.",
+    "category": "dare",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "dare-032",
+    "text": "Do a slow-motion replay of something that just happened in the game.",
+    "category": "dare",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "dare-033",
+    "text": "Group, pick a new nickname for {name} for the rest of the game.",
+    "category": "dare",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "dare-034",
+    "text": "Recite a tongue twister three times fast.",
+    "category": "dare",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "dare-035",
+    "text": "Spin around five times and then try to walk in a straight line.",
+    "category": "dare",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "dare-036",
+    "text": "{name}, play the waiter and take a drink order from every player.",
+    "category": "dare",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "dare-037",
+    "text": "Do your best robot dance for fifteen seconds.",
+    "category": "dare",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe",
+    "timerSeconds": 15
+  },
+  {
+    "id": "dare-038",
+    "text": "{name}, say something nice about every player in the room.",
+    "category": "dare",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "dare-039",
+    "text": "Make a funny face and hold it until your next turn.",
+    "category": "dare",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "dare-040",
+    "text": "Hum a song and let the group guess it.",
+    "category": "dare",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "dare-041",
+    "text": "Tell a story about your day using only questions.",
+    "category": "dare",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "dare-042",
+    "text": "Pretend you are on a cooking show and explain how to make a sandwich.",
+    "category": "dare",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "dare-043",
+    "text": "Whisper everything you say for the next two rounds.",
+    "category": "dare",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "dare-044",
+    "text": "Do a dramatic reading of the ingredients on a cereal box or snack packet.",
+    "category": "dare",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "dare-045",
+    "text": "Let the group pick a song and dance to it for thirty seconds.",
+    "category": "dare",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe",
+    "timerSeconds": 30
+  },
+  {
+    "id": "dare-046",
+    "text": "Call a close friend or family member and sing them happy birthday, even if it is not their birthday.",
+    "category": "dare",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "dare-047",
+    "text": "{other}, draw a harmless doodle on {name}'s hand with a washable marker.",
+    "category": "dare",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "dare-048",
+    "text": "Speak only in rhymes for the next three turns.",
+    "category": "dare",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "dare-049",
+    "text": "{name}, do your best impression of every other player in the room.",
+    "category": "dare",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "dare-050",
+    "text": "Pretend to be a news reporter and deliver the weather report about the party.",
+    "category": "dare",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "dare-051",
+    "text": "Let the group choose a fun filter and take a selfie with it, which stays private.",
+    "category": "dare",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "dare-052",
+    "text": "Narrate the next minute of the game like a nature documentary.",
+    "category": "dare",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "dare-053",
+    "text": "Do a dramatic slow-motion run across the room.",
+    "category": "dare",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe",
+    "timerSeconds": 15
+  },
+  {
+    "id": "dare-054",
+    "text": "Act out a scene from a famous movie while the group guesses.",
+    "category": "dare",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "dare-055",
+    "text": "Stand on one leg and sing a lullaby.",
+    "category": "dare",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe",
+    "timerSeconds": 20
+  },
+  {
+    "id": "dare-056",
+    "text": "Let someone else pick your next outfit accessory from what is in the room.",
+    "category": "dare",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "dare-057",
+    "text": "{name}, be everyone's personal assistant for one round and fetch whatever they ask, within reason.",
+    "category": "dare",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "dare-058",
+    "text": "Make up an advertisement for something nearby and pitch it to the group.",
+    "category": "dare",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "dare-059",
+    "text": "Do your best villain laugh and monologue for thirty seconds.",
+    "category": "dare",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe",
+    "timerSeconds": 30
+  },
+  {
+    "id": "dare-060",
+    "text": "Give a motivational speech to a houseplant or random object.",
+    "category": "dare",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "dare-061",
+    "text": "Lead the room in a short group exercise routine of your own invention.",
+    "category": "dare",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe",
+    "timerSeconds": 45
+  },
+  {
+    "id": "dare-062",
+    "text": "{name}, make {other} laugh without touching them in thirty seconds.",
+    "category": "dare",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe",
+    "timerSeconds": 30
+  },
+  {
+    "id": "dare-063",
+    "text": "Let the group decide how you must say \"yes\" for the rest of the game, for example in a funny voice.",
+    "category": "dare",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "dare-064",
+    "text": "{name} and {other}, swap an item of clothing, such as a jacket or hat, for two rounds.",
+    "category": "dare",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "dare-065",
+    "text": "Recreate a famous statue pose and hold it for fifteen seconds.",
+    "category": "dare",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe",
+    "timerSeconds": 15
+  },
+  {
+    "id": "dare-066",
+    "text": "Do a slow dramatic reading of the back of a shampoo bottle.",
+    "category": "dare",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "dare-067",
+    "text": "Pretend you are a tour guide and show the group around the room.",
+    "category": "dare",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "dare-068",
+    "text": "Let the group choose a silly walk and use it every time you move for the next three rounds.",
+    "category": "dare",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "dare-069",
+    "text": "Teach the group a made-up handshake and make everyone do it.",
+    "category": "dare",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "dare-070",
+    "text": "{name} and {other}: staring contest. First to blink loses.",
+    "category": "dare",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "dare-071",
+    "text": "Do your best baby-animal impression and let the group guess.",
+    "category": "dare",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "dare-072",
+    "text": "Present yourself as a contestant on a game show and introduce yourself with a funny backstory.",
+    "category": "dare",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "dare-073",
+    "text": "Perform a dramatic interpretive dance about your morning routine.",
+    "category": "dare",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "dare-074",
+    "text": "Hold a conversation with a stuffed toy or cushion as if it were your best friend.",
+    "category": "dare",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "dare-075",
+    "text": "Let the group vote on a silly costume you must assemble from items in the room.",
+    "category": "dare",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "dare-076",
+    "text": "Do your best runway walk wearing the silliest outfit combination the group can assemble.",
+    "category": "dare",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "dare-077",
+    "text": "Perform a one-person musical about the last thing you ate.",
+    "category": "dare",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "dare-078",
+    "text": "Create a dramatic breaking news story about a missing sock and report it live.",
+    "category": "dare",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "dare-079",
+    "text": "{name} vs {other}: lip sync battle with a song picked by the group.",
+    "category": "dare",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "dare-080",
+    "text": "Be a human statue for one minute while others try to make you laugh.",
+    "category": "dare",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe",
+    "timerSeconds": 60
+  },
+  {
+    "id": "dare-081",
+    "text": "Do a full dramatic movie trailer voiceover for the rest of this round.",
+    "category": "dare",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "dare-082",
+    "text": "Hold an ice cube in your hand until the group finishes counting to thirty.",
+    "category": "dare",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe",
+    "timerSeconds": 30
+  },
+  {
+    "id": "dare-083",
+    "text": "Teach the group a dance you invent on the spot, and make everyone perform it.",
+    "category": "dare",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "dare-084",
+    "text": "{name}, pretend to be {other} until someone guesses who you are.",
+    "category": "dare",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "dare-085",
+    "text": "Let the group choose a famous personality and speak like them for three turns.",
+    "category": "dare",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "dare-086",
+    "text": "Give a wedding-style toast for two random objects in the room.",
+    "category": "dare",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "dare-087",
+    "text": "Invent a new national anthem for the room and lead everyone in singing it.",
+    "category": "dare",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "dare-088",
+    "text": "Act as a food critic and review the snacks with ridiculous exaggeration.",
+    "category": "dare",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "dare-089",
+    "text": "Do a dramatic soap-opera confession about something harmless, like stealing the last slice of pizza.",
+    "category": "dare",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "dare-090",
+    "text": "Try to lick your elbow, and have the group judge your effort out of ten.",
+    "category": "dare",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "dare-091",
+    "text": "Perform a magic trick, real or fake, with complete confidence.",
+    "category": "dare",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "dare-092",
+    "text": "Conduct an imaginary orchestra to a song the group picks.",
+    "category": "dare",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "dare-093",
+    "text": "Pretend you are a sports commentator for the next thirty seconds of whatever the group does.",
+    "category": "dare",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe",
+    "timerSeconds": 30
+  },
+  {
+    "id": "dare-094",
+    "text": "Wear a bowl or pot as a crown and rule the room with silly laws for two rounds.",
+    "category": "dare",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "dare-095",
+    "text": "{name}, follow {other} around like a nature documentary host, narrating everything.",
+    "category": "dare",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "dare-096",
+    "text": "Stage a fake argument with an inanimate object and let the group decide the winner.",
+    "category": "dare",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "dare-097",
+    "text": "Sing a made-up love song to your favourite snack.",
+    "category": "dare",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "dare-098",
+    "text": "Give a TED Talk titled \"Why Pineapple on Pizza is a Masterpiece,\" or the opposite, for one minute.",
+    "category": "dare",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe",
+    "timerSeconds": 60
+  },
+  {
+    "id": "dare-099",
+    "text": "{name}, write a mock review of {other} and read it out loud, keeping it kind.",
+    "category": "dare",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "dare-100",
+    "text": "Act out the last movie you saw using only gestures while the group guesses.",
+    "category": "dare",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "wyr-015",
+    "text": "Would you rather have unlimited pizza or unlimited ice cream for life?",
+    "category": "wyr",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe",
+    "pickA": 69
+  },
+  {
+    "id": "wyr-016",
+    "text": "{name}, would you rather be able to fly or be invisible?",
+    "category": "wyr",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe",
+    "pickA": 55
+  },
+  {
+    "id": "wyr-017",
+    "text": "Would you rather live without social media or without streaming services?",
+    "category": "wyr",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe",
+    "pickA": 55
+  },
+  {
+    "id": "wyr-018",
+    "text": "Would you rather always be ten minutes early or always be ten minutes late?",
+    "category": "wyr",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe",
+    "pickA": 68
+  },
+  {
+    "id": "wyr-019",
+    "text": "Would you rather be able to freeze time or slow it down?",
+    "category": "wyr",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe",
+    "pickA": 46
+  },
+  {
+    "id": "wyr-020",
+    "text": "Would you rather travel to the past or to the future?",
+    "category": "wyr",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe",
+    "pickA": 22
+  },
+  {
+    "id": "wyr-021",
+    "text": "Would you rather have an extra hour every day or an extra day every week?",
+    "category": "wyr",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe",
+    "pickA": 32
+  },
+  {
+    "id": "wyr-022",
+    "text": "{name}, would you rather live in a treehouse or on a houseboat?",
+    "category": "wyr",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe",
+    "pickA": 78
+  },
+  {
+    "id": "wyr-023",
+    "text": "Would you rather have the ability to talk to animals or speak every human language?",
+    "category": "wyr",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe",
+    "pickA": 26
+  },
+  {
+    "id": "wyr-024",
+    "text": "Would you rather eat your favourite meal every day or try something new every day?",
+    "category": "wyr",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe",
+    "pickA": 24
+  },
+  {
+    "id": "wyr-025",
+    "text": "Would you rather have a personal chef or a personal driver?",
+    "category": "wyr",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe",
+    "pickA": 51
+  },
+  {
+    "id": "wyr-026",
+    "text": "{name}, would you rather be a famous singer or a famous actor?",
+    "category": "wyr",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe",
+    "pickA": 63
+  },
+  {
+    "id": "wyr-027",
+    "text": "Would you rather never have to sleep or never have to eat?",
+    "category": "wyr",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe",
+    "pickA": 77
+  },
+  {
+    "id": "wyr-028",
+    "text": "Would you rather spend a month in the mountains or at the beach?",
+    "category": "wyr",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe",
+    "pickA": 64
+  },
+  {
+    "id": "wyr-029",
+    "text": "Would you rather have a pet dragon or a pet unicorn?",
+    "category": "wyr",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe",
+    "pickA": 58
+  },
+  {
+    "id": "wyr-030",
+    "text": "Would you rather have no phone for a month or no internet for a week?",
+    "category": "wyr",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe",
+    "pickA": 77
+  },
+  {
+    "id": "wyr-031",
+    "text": "Would you rather be famous for a hilarious blooper or anonymous for a brilliant invention?",
+    "category": "wyr",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe",
+    "pickA": 43
+  },
+  {
+    "id": "wyr-032",
+    "text": "{name}, would you rather always have to sing instead of speaking or dance instead of walking?",
+    "category": "wyr",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe",
+    "pickA": 62
+  },
+  {
+    "id": "wyr-033",
+    "text": "Would you rather give up your phone or give up your best friend's phone number?",
+    "category": "wyr",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe",
+    "pickA": 24
+  },
+  {
+    "id": "wyr-034",
+    "text": "Would you rather have to tell the truth or be believed no matter what you say?",
+    "category": "wyr",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe",
+    "pickA": 43
+  },
+  {
+    "id": "wyr-035",
+    "text": "Would you rather lose all your photos or all your contacts?",
+    "category": "wyr",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe",
+    "pickA": 52
+  },
+  {
+    "id": "wyr-036",
+    "text": "{name}, would you rather have a loud laugh or a very squeaky voice forever?",
+    "category": "wyr",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe",
+    "pickA": 38
+  },
+  {
+    "id": "wyr-037",
+    "text": "Would you rather be stuck in a lift with your boss or with an ex?",
+    "category": "wyr",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe",
+    "pickA": 64
+  },
+  {
+    "id": "wyr-038",
+    "text": "Would you rather always smell like onions or sound like a goat when you laugh?",
+    "category": "wyr",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe",
+    "pickA": 62
+  },
+  {
+    "id": "wyr-039",
+    "text": "Would you rather have everyone know your search history or your playlist for a week?",
+    "category": "wyr",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe",
+    "pickA": 49
+  },
+  {
+    "id": "wyr-040",
+    "text": "Would you rather have a room full of snakes or a room full of cockroaches for one hour?",
+    "category": "wyr",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe",
+    "pickA": 23
+  },
+  {
+    "id": "wyr-041",
+    "text": "Would you rather be the funniest person in the room or the most attractive person in the room?",
+    "category": "wyr",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe",
+    "pickA": 25
+  },
+  {
+    "id": "wyr-042",
+    "text": "{name}, would you rather spend a year with no music or no colour?",
+    "category": "wyr",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe",
+    "pickA": 56
+  },
+  {
+    "id": "wyr-043",
+    "text": "Would you rather have a bad haircut for a year or an awful tattoo for a day (washable)?",
+    "category": "wyr",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe",
+    "pickA": 34
+  },
+  {
+    "id": "wyr-044",
+    "text": "Would you rather have a tiny house in paradise or a mansion in a boring place?",
+    "category": "wyr",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe",
+    "pickA": 41
+  },
+  {
+    "id": "wyr-045",
+    "text": "Would you rather have a dramatic entrance every time or a dramatic exit?",
+    "category": "wyr",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe",
+    "pickA": 27
+  },
+  {
+    "id": "wyr-046",
+    "text": "{name}, would you rather give up all desserts for a year or all fried food for a year?",
+    "category": "wyr",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe",
+    "pickA": 54
+  },
+  {
+    "id": "wyr-047",
+    "text": "Would you rather have to do a stand-up set at a wedding or sing karaoke at a funeral?",
+    "category": "wyr",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe",
+    "pickA": 58
+  },
+  {
+    "id": "wyr-048",
+    "text": "Would you rather swap lives with a celebrity for a day or with a billionaire for a year?",
+    "category": "wyr",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe",
+    "pickA": 68
+  },
+  {
+    "id": "wyr-049",
+    "text": "Would you rather have an unlimited bank account that vanishes at 30 or a moderate income forever?",
+    "category": "wyr",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe",
+    "pickA": 67
+  },
+  {
+    "id": "wyr-050",
+    "text": "Would you rather be a legend at a party everyone forgets or a forgettable guest everyone loves?",
+    "category": "wyr",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe",
+    "pickA": 65
+  },
+  {
+    "id": "wyr-051",
+    "text": "Would you rather give your phone's lock-screen to the group for a month or let them choose your profile photo?",
+    "category": "wyr",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe",
+    "pickA": 35
+  },
+  {
+    "id": "wyr-052",
+    "text": "{name}, would you rather be trapped in a hotel with annoying people or alone in a cabin with no signal?",
+    "category": "wyr",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe",
+    "pickA": 34
+  },
+  {
+    "id": "wyr-053",
+    "text": "Would you rather battle one horse-sized duck or a hundred duck-sized horses?",
+    "category": "wyr",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe",
+    "pickA": 25
+  },
+  {
+    "id": "wyr-054",
+    "text": "Would you rather replay every embarrassing moment each night or forget every happy memory?",
+    "category": "wyr",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe",
+    "pickA": 50
+  },
+  {
+    "id": "wyr-055",
+    "text": "Would you rather be a legendary prankster who is always found out or a terrible prankster nobody notices?",
+    "category": "wyr",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe",
+    "pickA": 59
+  },
+  {
+    "id": "wyr-056",
+    "text": "{name}, would you rather have to pick everyone's outfits for a month or never choose your own?",
+    "category": "wyr",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe",
+    "pickA": 60
+  },
+  {
+    "id": "wyr-057",
+    "text": "Would you rather start every sentence with \"Listen\" or end every sentence with \"obviously\"?",
+    "category": "wyr",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe",
+    "pickA": 41
+  },
+  {
+    "id": "wyr-058",
+    "text": "Would you rather have a talking cat who hates you or a silent dog who adores you?",
+    "category": "wyr",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe",
+    "pickA": 73
+  },
+  {
+    "id": "wyr-059",
+    "text": "Would you rather be the main character in a comedy or a sidekick in an action movie?",
+    "category": "wyr",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe",
+    "pickA": 34
+  },
+  {
+    "id": "wyr-060",
+    "text": "Would you rather argue with a toddler or a parrot that repeats everything you say?",
+    "category": "wyr",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe",
+    "pickA": 33
+  },
+  {
+    "id": "couple-013",
+    "text": "What is your favourite memory of the two of you laughing together?",
+    "category": "couple",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "couple-014",
+    "text": "What is a place you would love to visit together someday?",
+    "category": "couple",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "couple-015",
+    "text": "What is a meal you would love to cook together?",
+    "category": "couple",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "couple-016",
+    "text": "What is one thing you love about how your partner makes you feel?",
+    "category": "couple",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "couple-017",
+    "text": "Plan a cosy movie night together by choosing the film and snacks.",
+    "category": "couple",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "couple-018",
+    "text": "What was your first impression of each other?",
+    "category": "couple",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "couple-019",
+    "text": "What is a small tradition you would like to start together?",
+    "category": "couple",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "couple-020",
+    "text": "What is the funniest nickname you have for your partner?",
+    "category": "couple",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "couple-021",
+    "text": "What do you think is your partner's best hidden talent?",
+    "category": "couple",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "couple-022",
+    "text": "Share something you appreciated about your partner this week.",
+    "category": "couple",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "couple-023",
+    "text": "What is one thing you would like to try together that scares you a little?",
+    "category": "couple",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "couple-024",
+    "text": "Guess what your partner would order at a restaurant, then check.",
+    "category": "couple",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "couple-025",
+    "text": "Recreate your favourite photo together as dramatically as possible.",
+    "category": "couple",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "couple-026",
+    "text": "What is a trait of your partner that you would want to pass on to your children or pets?",
+    "category": "couple",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "couple-027",
+    "text": "Take turns giving each other a one-minute shoulder massage.",
+    "category": "couple",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "couple-028",
+    "text": "Describe your partner's biggest quirk as if it were a superpower.",
+    "category": "couple",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "couple-029",
+    "text": "What is a mistake you both laugh about now?",
+    "category": "couple",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "couple-030",
+    "text": "Slow dance together for thirty seconds without music.",
+    "category": "couple",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "couple-031",
+    "text": "Write a one-line love poem for your partner and read it out.",
+    "category": "couple",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "couple-032",
+    "text": "Act out the story of how you met as a dramatic movie trailer.",
+    "category": "couple",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "couple-033",
+    "text": "Plan an extravagant imaginary honeymoon in sixty seconds and pitch it to the group.",
+    "category": "couple",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "couple-034",
+    "text": "Compete to give the most over-the-top compliment to your partner.",
+    "category": "couple",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "couple-035",
+    "text": "Create a secret handshake together and perform it with full seriousness.",
+    "category": "couple",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "couple-036",
+    "text": "Pretend you are old and retired, and argue about something small like grandparents.",
+    "category": "couple",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "couple-037",
+    "text": "Let the group choose a famous couple and imitate them for thirty seconds.",
+    "category": "couple",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "couple-038",
+    "text": "Write and sing a short jingle about your relationship.",
+    "category": "couple",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "couple-039",
+    "text": "Do a dramatic reenactment of a classic couple's argument over who left the lights on.",
+    "category": "couple",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "couple-040",
+    "text": "Recreate a famous romantic movie scene with the group directing.",
+    "category": "couple",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "nhie-001",
+    "text": "Never have I ever fallen asleep during a movie at the cinema.",
+    "category": "nhie",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "nhie-002",
+    "text": "Never have I ever pretended to know a song and mumbled the words.",
+    "category": "nhie",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "nhie-003",
+    "text": "Never have I ever waved back at someone who was waving at the person behind me.",
+    "category": "nhie",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "nhie-004",
+    "text": "Never have I ever eaten something that fell on the floor.",
+    "category": "nhie",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "nhie-005",
+    "text": "Never have I ever laughed so hard that something came out of my nose.",
+    "category": "nhie",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "nhie-006",
+    "text": "Never have I ever re-gifted a present.",
+    "category": "nhie",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "nhie-007",
+    "text": "Never have I ever walked into a glass door.",
+    "category": "nhie",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "nhie-008",
+    "text": "Never have I ever sent a message to the wrong group chat.",
+    "category": "nhie",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "nhie-009",
+    "text": "Never have I ever binge-watched a whole season in one day.",
+    "category": "nhie",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "nhie-010",
+    "text": "Never have I ever lied about my age to get a discount.",
+    "category": "nhie",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "nhie-011",
+    "text": "Never have I ever stalked an ex's profile late at night.",
+    "category": "nhie",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "nhie-012",
+    "text": "Never have I ever faked being sick to skip plans.",
+    "category": "nhie",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "nhie-013",
+    "text": "Never have I ever read someone's messages over their shoulder.",
+    "category": "nhie",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "nhie-014",
+    "text": "Never have I ever had a crush on a friend's sibling.",
+    "category": "nhie",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "nhie-015",
+    "text": "Never have I ever pretended my phone died to avoid replying.",
+    "category": "nhie",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "nhie-016",
+    "text": "Never have I ever said 'I'm on my way' before leaving home.",
+    "category": "nhie",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "nhie-017",
+    "text": "Never have I ever ghosted someone after a first date.",
+    "category": "nhie",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "nhie-018",
+    "text": "Never have I ever lied in this game already tonight.",
+    "category": "nhie",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "nhie-019",
+    "text": "Never have I ever kept a gift I promised to return.",
+    "category": "nhie",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "nhie-020",
+    "text": "Never have I ever blamed a smell on someone else.",
+    "category": "nhie",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "nhie-021",
+    "text": "Never have I ever had a crush on someone in this room.",
+    "category": "nhie",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "mild_suggestive"
+  },
+  {
+    "id": "nhie-022",
+    "text": "Never have I ever sent a flirty text and instantly regretted it.",
+    "category": "nhie",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "mild_suggestive"
+  },
+  {
+    "id": "nhie-023",
+    "text": "Never have I ever been on a date I wanted to leave within five minutes.",
+    "category": "nhie",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "mild_suggestive"
+  },
+  {
+    "id": "nhie-024",
+    "text": "Never have I ever kissed someone and forgotten their name.",
+    "category": "nhie",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "mild_suggestive"
+  },
+  {
+    "id": "nhie-025",
+    "text": "Never have I ever written a love letter I never sent.",
+    "category": "nhie",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "mild_suggestive"
+  },
+  {
+    "id": "nhie-026",
+    "text": "Never have I ever practised a kiss on my hand or a pillow.",
+    "category": "nhie",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "mild_suggestive"
+  },
+  {
+    "id": "nhie-027",
+    "text": "Never have I ever made a move on someone at a wedding.",
+    "category": "nhie",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "mild_suggestive"
+  },
+  {
+    "id": "nhie-028",
+    "text": "Never have I ever pretended to be single when I wasn't.",
+    "category": "nhie",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "mild_suggestive"
+  },
+  {
+    "id": "nhie-029",
+    "text": "Never have I ever had a dream about someone here.",
+    "category": "nhie",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "mild_suggestive"
+  },
+  {
+    "id": "nhie-030",
+    "text": "Never have I ever had a secret relationship nobody knew about.",
+    "category": "nhie",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "mild_suggestive"
+  },
+  {
+    "id": "mlt-001",
+    "text": "Who is most likely to forget their own birthday?",
+    "category": "mlt",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "mlt-002",
+    "text": "Who is most likely to become famous by accident?",
+    "category": "mlt",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "mlt-003",
+    "text": "Who is most likely to survive a zombie apocalypse?",
+    "category": "mlt",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "mlt-004",
+    "text": "Who is most likely to cry at an advert?",
+    "category": "mlt",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "mlt-005",
+    "text": "Who is most likely to get lost in their own neighbourhood?",
+    "category": "mlt",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "mlt-006",
+    "text": "Who is most likely to adopt ten pets?",
+    "category": "mlt",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "mlt-007",
+    "text": "Who is most likely to laugh at the worst moment?",
+    "category": "mlt",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "mlt-008",
+    "text": "Who is most likely to reply to a message three days later?",
+    "category": "mlt",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "mlt-009",
+    "text": "Who is most likely to win a reality show?",
+    "category": "mlt",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "mlt-010",
+    "text": "Who is most likely to start a business from their bedroom?",
+    "category": "mlt",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "mlt-011",
+    "text": "Who is most likely to text an ex tonight?",
+    "category": "mlt",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "mlt-012",
+    "text": "Who is most likely to have a secret social media account?",
+    "category": "mlt",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "mlt-013",
+    "text": "Who is most likely to cancel plans at the last minute?",
+    "category": "mlt",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "mlt-014",
+    "text": "Who is most likely to lie about where they are?",
+    "category": "mlt",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "mlt-015",
+    "text": "Who is most likely to fall for someone in one evening?",
+    "category": "mlt",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "mlt-016",
+    "text": "Who is most likely to read their partner's chats?",
+    "category": "mlt",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "mlt-017",
+    "text": "Who is most likely to spend a month's salary in one weekend?",
+    "category": "mlt",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "mlt-018",
+    "text": "Who is most likely to get into an argument with a stranger online?",
+    "category": "mlt",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "mlt-019",
+    "text": "Who is most likely to have the most embarrassing search history?",
+    "category": "mlt",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "mlt-020",
+    "text": "Who is most likely to be the first to get married?",
+    "category": "mlt",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "mlt-021",
+    "text": "Who is most likely to flirt their way out of trouble?",
+    "category": "mlt",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "mild_suggestive"
+  },
+  {
+    "id": "mlt-022",
+    "text": "Who is most likely to have a crush on someone here right now?",
+    "category": "mlt",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "mild_suggestive"
+  },
+  {
+    "id": "mlt-023",
+    "text": "Who is most likely to go on three dates in one week?",
+    "category": "mlt",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "mild_suggestive"
+  },
+  {
+    "id": "mlt-024",
+    "text": "Who is most likely to slide into a celebrity's DMs?",
+    "category": "mlt",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "mild_suggestive"
+  },
+  {
+    "id": "mlt-025",
+    "text": "Who is most likely to fall for their best friend?",
+    "category": "mlt",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "mild_suggestive"
+  },
+  {
+    "id": "mlt-026",
+    "text": "Who is most likely to kiss someone at midnight on New Year's?",
+    "category": "mlt",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "mild_suggestive"
+  },
+  {
+    "id": "mlt-027",
+    "text": "Who is most likely to have the wildest dating story?",
+    "category": "mlt",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "mild_suggestive"
+  },
+  {
+    "id": "mlt-028",
+    "text": "Who is most likely to get back with an ex?",
+    "category": "mlt",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "mild_suggestive"
+  },
+  {
+    "id": "mlt-029",
+    "text": "Who is most likely to elope without telling anyone?",
+    "category": "mlt",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "mild_suggestive"
+  },
+  {
+    "id": "mlt-030",
+    "text": "Who is most likely to break the most hearts?",
+    "category": "mlt",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "mild_suggestive"
+  },
+  {
+    "id": "hotseat-001",
+    "text": "Hot seat: {name}, the group asks you rapid-fire questions about your childhood. Answer fast, no thinking.",
+    "category": "hotseat",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe",
+    "timerSeconds": 60
+  },
+  {
+    "id": "hotseat-002",
+    "text": "Hot seat: {name}, everyone asks you one 'this or that' question. You have two seconds per answer.",
+    "category": "hotseat",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe",
+    "timerSeconds": 60
+  },
+  {
+    "id": "hotseat-003",
+    "text": "Hot seat: {name}, the group asks about your favourite foods, films and songs. No skipping allowed until time is up.",
+    "category": "hotseat",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe",
+    "timerSeconds": 60
+  },
+  {
+    "id": "hotseat-004",
+    "text": "Hot seat: {name}, each player asks what you would do with a million rupees. Give a different answer every time.",
+    "category": "hotseat",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe",
+    "timerSeconds": 60
+  },
+  {
+    "id": "hotseat-005",
+    "text": "Hot seat: {name}, the group fires questions about your school days. Keep it quick.",
+    "category": "hotseat",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe",
+    "timerSeconds": 60
+  },
+  {
+    "id": "hotseat-006",
+    "text": "Hot seat: {name}, everyone asks you about your weirdest habits. Answer honestly.",
+    "category": "hotseat",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe",
+    "timerSeconds": 60
+  },
+  {
+    "id": "hotseat-007",
+    "text": "Hot seat: {name}, the group asks about your dream holiday. Answer in one word each.",
+    "category": "hotseat",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe",
+    "timerSeconds": 60
+  },
+  {
+    "id": "hotseat-008",
+    "text": "Hot seat: {name}, each player asks you a 'would you ever' question. Yes or no only.",
+    "category": "hotseat",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe",
+    "timerSeconds": 60
+  },
+  {
+    "id": "hotseat-009",
+    "text": "Hot seat: {name}, {other} leads a mini interview about your perfect day.",
+    "category": "hotseat",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe",
+    "timerSeconds": 60
+  },
+  {
+    "id": "hotseat-010",
+    "text": "Hot seat: {name}, the group asks about your biggest pet peeves. Rapid fire.",
+    "category": "hotseat",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe",
+    "timerSeconds": 60
+  },
+  {
+    "id": "hotseat-011",
+    "text": "Hot seat: {name}, the group asks about your past relationships. Answer or say 'pass' at most twice.",
+    "category": "hotseat",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe",
+    "timerSeconds": 60
+  },
+  {
+    "id": "hotseat-012",
+    "text": "Hot seat: {name}, everyone asks you about your most embarrassing moments.",
+    "category": "hotseat",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe",
+    "timerSeconds": 60
+  },
+  {
+    "id": "hotseat-013",
+    "text": "Hot seat: {name}, each player asks what you really think of them. Be kind but honest.",
+    "category": "hotseat",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe",
+    "timerSeconds": 60
+  },
+  {
+    "id": "hotseat-014",
+    "text": "Hot seat: {name}, the group asks about the last lie you told. Defend yourself.",
+    "category": "hotseat",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe",
+    "timerSeconds": 60
+  },
+  {
+    "id": "hotseat-015",
+    "text": "Hot seat: {name}, {other} asks the questions and everyone else judges your answers.",
+    "category": "hotseat",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe",
+    "timerSeconds": 60
+  },
+  {
+    "id": "hotseat-016",
+    "text": "Hot seat: {name}, the group asks about your worst date ever.",
+    "category": "hotseat",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe",
+    "timerSeconds": 60
+  },
+  {
+    "id": "hotseat-017",
+    "text": "Hot seat: {name}, everyone asks about your secret talents and guilty pleasures.",
+    "category": "hotseat",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe",
+    "timerSeconds": 60
+  },
+  {
+    "id": "hotseat-018",
+    "text": "Hot seat: {name}, the group asks about your screen time and most-used apps. Show the stats if you dare.",
+    "category": "hotseat",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe",
+    "timerSeconds": 60
+  },
+  {
+    "id": "hotseat-019",
+    "text": "Hot seat: {name}, each player asks you who you would call in an emergency and why.",
+    "category": "hotseat",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe",
+    "timerSeconds": 60
+  },
+  {
+    "id": "hotseat-020",
+    "text": "Hot seat: {name}, the group grills you about the last thing you got in trouble for.",
+    "category": "hotseat",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe",
+    "timerSeconds": 60
+  },
+  {
+    "id": "hotseat-021",
+    "text": "Hot seat: {name}, the group asks about your crushes, past and present. Two passes allowed.",
+    "category": "hotseat",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "mild_suggestive",
+    "timerSeconds": 60
+  },
+  {
+    "id": "hotseat-022",
+    "text": "Hot seat: {name}, everyone asks about your ideal partner. Be specific.",
+    "category": "hotseat",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "mild_suggestive",
+    "timerSeconds": 60
+  },
+  {
+    "id": "hotseat-023",
+    "text": "Hot seat: {name}, {other} asks three flirty questions. Answer each with a straight face.",
+    "category": "hotseat",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "mild_suggestive",
+    "timerSeconds": 60
+  },
+  {
+    "id": "hotseat-024",
+    "text": "Hot seat: {name}, the group asks about your boldest move on a date.",
+    "category": "hotseat",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "mild_suggestive",
+    "timerSeconds": 60
+  },
+  {
+    "id": "hotseat-025",
+    "text": "Hot seat: {name}, each player asks a 'have you ever' about romance. Yes or no only.",
+    "category": "hotseat",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "mild_suggestive",
+    "timerSeconds": 60
+  },
+  {
+    "id": "hotseat-026",
+    "text": "Hot seat: {name}, the group asks about your most awkward kiss.",
+    "category": "hotseat",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "mild_suggestive",
+    "timerSeconds": 60
+  },
+  {
+    "id": "hotseat-027",
+    "text": "Hot seat: {name}, everyone asks who in this room you would date if you had to choose.",
+    "category": "hotseat",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "mild_suggestive",
+    "timerSeconds": 60
+  },
+  {
+    "id": "hotseat-028",
+    "text": "Hot seat: {name}, the group asks about the cheesiest pickup line you have used or heard.",
+    "category": "hotseat",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "mild_suggestive",
+    "timerSeconds": 60
+  },
+  {
+    "id": "hotseat-029",
+    "text": "Hot seat: {name}, each player asks about your dating red flags. Own them.",
+    "category": "hotseat",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "mild_suggestive",
+    "timerSeconds": 60
+  },
+  {
+    "id": "hotseat-030",
+    "text": "Hot seat: {name}, the group asks about your most romantic secret. Skip once if you need to.",
+    "category": "hotseat",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "mild_suggestive",
+    "timerSeconds": 60
+  },
+  {
+    "id": "closer-chill-01",
+    "text": "{name}, tell {other} the exact moment you first realised you liked them.",
+    "category": "closer",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe",
+    "pose": "talk"
+  },
+  {
+    "id": "closer-chill-02",
+    "text": "Hold hands and look into each other's eyes without talking or laughing until the timer ends.",
+    "category": "closer",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe",
+    "timerSeconds": 60,
+    "pose": "hands"
+  },
+  {
+    "id": "closer-chill-03",
+    "text": "{name}, give {other} three compliments that have nothing to do with looks.",
+    "category": "closer",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe",
+    "pose": "talk"
+  },
+  {
+    "id": "closer-chill-04",
+    "text": "{name}, describe your perfect lazy Sunday together, from wake-up to bedtime.",
+    "category": "closer",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe",
+    "pose": "cuddle"
+  },
+  {
+    "id": "closer-chill-05",
+    "text": "{name}, what is one small habit of {other}'s that you secretly adore?",
+    "category": "closer",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe",
+    "pose": "talk"
+  },
+  {
+    "id": "closer-chill-06",
+    "text": "Slow dance together to a song {other} picks. No phones, just the two of you.",
+    "category": "closer",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe",
+    "timerSeconds": 90,
+    "pose": "slow_dance"
+  },
+  {
+    "id": "closer-chill-07",
+    "text": "{name}, give {other} a gentle hand massage while telling them about your day.",
+    "category": "closer",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe",
+    "timerSeconds": 60,
+    "pose": "hand_touch"
+  },
+  {
+    "id": "closer-chill-08",
+    "text": "{name}, recreate the first hug you ever gave {other}.",
+    "category": "closer",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe",
+    "pose": "hug_behind"
+  },
+  {
+    "id": "closer-chill-09",
+    "text": "{name}, what song makes you think of {other}? Hum a bit of it.",
+    "category": "closer",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe",
+    "pose": "talk"
+  },
+  {
+    "id": "closer-chill-10",
+    "text": "{name}, write a three-line love note to {other} with your finger on their palm. They have to guess it.",
+    "category": "closer",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe",
+    "pose": "hand_touch"
+  },
+  {
+    "id": "closer-chill-11",
+    "text": "{name}, tell {other} one thing they did this month that made you feel loved.",
+    "category": "closer",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe",
+    "pose": "talk"
+  },
+  {
+    "id": "closer-chill-12",
+    "text": "Sit back to back and lean on each other. {name} describes {other}'s face from memory in detail.",
+    "category": "closer",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe",
+    "pose": "back_to_back"
+  },
+  {
+    "id": "closer-chill-13",
+    "text": "{name}, give {other} a forehead kiss and say one thing you are grateful for about them.",
+    "category": "closer",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe",
+    "pose": "foreheads"
+  },
+  {
+    "id": "closer-chill-14",
+    "text": "{name}, what is the most romantic thing {other} has ever done for you?",
+    "category": "closer",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe",
+    "pose": "talk"
+  },
+  {
+    "id": "closer-chill-15",
+    "text": "Cuddle up on the couch together and decide your next date night before the timer ends.",
+    "category": "closer",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe",
+    "timerSeconds": 60,
+    "pose": "cuddle"
+  },
+  {
+    "id": "closer-chill-16",
+    "text": "{name}, brush {other}'s hair or gently play with it until the timer ends.",
+    "category": "closer",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe",
+    "timerSeconds": 45,
+    "pose": "massage"
+  },
+  {
+    "id": "closer-chill-17",
+    "text": "{name}, what is a place you would love to watch a sunset with {other}?",
+    "category": "closer",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe",
+    "pose": "cuddle"
+  },
+  {
+    "id": "closer-chill-18",
+    "text": "{name}, tell {other} what you noticed first about them, and what you notice most now.",
+    "category": "closer",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe",
+    "pose": "talk"
+  },
+  {
+    "id": "closer-chill-19",
+    "text": "Check-in: {name}, ask {other} what kind of affection they love most right now, and really listen.",
+    "category": "closer",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe",
+    "pose": "talk"
+  },
+  {
+    "id": "closer-chill-20",
+    "text": "{name}, wrap {other} in your arms from behind and sway gently together.",
+    "category": "closer",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe",
+    "timerSeconds": 30,
+    "pose": "hug_behind"
+  },
+  {
+    "id": "closer-bold-01",
+    "text": "{name}, give {other} a slow shoulder and neck massage. {other} says when to go softer or stronger.",
+    "category": "closer",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "mild_suggestive",
+    "timerSeconds": 90,
+    "pose": "massage"
+  },
+  {
+    "id": "closer-bold-02",
+    "text": "{name}, whisper in {other}'s ear the thing you find most attractive about them.",
+    "category": "closer",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "mild_suggestive",
+    "pose": "whisper"
+  },
+  {
+    "id": "closer-bold-03",
+    "text": "{name}, kiss {other} somewhere other than the lips. Ask first, then let them guess where comes next.",
+    "category": "closer",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "mild_suggestive",
+    "pose": "kiss_cheek"
+  },
+  {
+    "id": "closer-bold-04",
+    "text": "{name}, what is the most attractive thing {other} has ever worn?",
+    "category": "closer",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "mild_suggestive",
+    "pose": "talk"
+  },
+  {
+    "id": "closer-bold-05",
+    "text": "{name}, describe your idea of a perfect romantic evening with {other} in five sentences.",
+    "category": "closer",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "mild_suggestive",
+    "pose": "talk"
+  },
+  {
+    "id": "closer-bold-06",
+    "text": "Blindfold {name} with a scarf. {other} gives them three gentle touches on the hands and arms, and {name} guesses what touched them.",
+    "category": "closer",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "mild_suggestive",
+    "pose": "hand_touch"
+  },
+  {
+    "id": "closer-bold-07",
+    "text": "{name}, slow dance with {other} with your foreheads touching the whole time.",
+    "category": "closer",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "mild_suggestive",
+    "timerSeconds": 60,
+    "pose": "foreheads"
+  },
+  {
+    "id": "closer-bold-08",
+    "text": "{name}, give {other} the best kiss on the cheek you have ever given anyone.",
+    "category": "closer",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "mild_suggestive",
+    "pose": "kiss_cheek"
+  },
+  {
+    "id": "closer-bold-09",
+    "text": "{name}, what is one thing {other} does that instantly puts you in a romantic mood?",
+    "category": "closer",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "mild_suggestive",
+    "pose": "talk"
+  },
+  {
+    "id": "closer-bold-10",
+    "text": "{name}, trace a heart on {other}'s back with your fingertip and then say what you love about them.",
+    "category": "closer",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "mild_suggestive",
+    "pose": "massage"
+  },
+  {
+    "id": "closer-bold-11",
+    "text": "Lie down side by side and match your breathing. Whoever giggles first owes the other a back rub later.",
+    "category": "closer",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "mild_suggestive",
+    "timerSeconds": 60,
+    "pose": "lie_down"
+  },
+  {
+    "id": "closer-bold-12",
+    "text": "{name}, tell {other} about a daydream you've had about them. Keep it sweet, they can ask one follow-up.",
+    "category": "closer",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "mild_suggestive",
+    "pose": "whisper"
+  },
+  {
+    "id": "closer-bold-13",
+    "text": "{name}, flirt with {other} like you are meeting for the very first time at a café.",
+    "category": "closer",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "mild_suggestive",
+    "timerSeconds": 45,
+    "pose": "talk"
+  },
+  {
+    "id": "closer-bold-14",
+    "text": "{name}, give {other} a foot rub while they tell you their favourite memory of you two.",
+    "category": "closer",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "mild_suggestive",
+    "timerSeconds": 90,
+    "pose": "hand_touch"
+  },
+  {
+    "id": "closer-bold-15",
+    "text": "{name}, kiss the back of {other}'s hand like royalty and invite them to a dance.",
+    "category": "closer",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "mild_suggestive",
+    "pose": "hand_kiss"
+  },
+  {
+    "id": "closer-bold-16",
+    "text": "{name}, what is one romantic thing you have always wanted to try together but never suggested?",
+    "category": "closer",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "mild_suggestive",
+    "pose": "talk"
+  },
+  {
+    "id": "closer-bold-17",
+    "text": "{name}, describe {other}'s smile as if you were writing a poem about it.",
+    "category": "closer",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "mild_suggestive",
+    "pose": "talk"
+  },
+  {
+    "id": "closer-bold-18",
+    "text": "Sit facing each other, knees touching. {name} gets 30 seconds to make {other} blush without touching them.",
+    "category": "closer",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "mild_suggestive",
+    "timerSeconds": 30,
+    "pose": "talk"
+  },
+  {
+    "id": "closer-bold-19",
+    "text": "Check-in: {name}, tell {other} one thing you would love more of, and one thing you would like less of. Gently.",
+    "category": "closer",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "mild_suggestive",
+    "pose": "talk"
+  },
+  {
+    "id": "closer-bold-20",
+    "text": "{name}, pick {other}'s favourite cuddle position and stay in it until the timer ends.",
+    "category": "closer",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "mild_suggestive",
+    "timerSeconds": 60,
+    "pose": "cuddle"
+  },
+  {
+    "id": "closer-wild-01",
+    "text": "{name}, give {other} a slow kiss on the neck. Ask first, and stop if they say so.",
+    "category": "closer",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "mild_suggestive",
+    "pose": "kiss_cheek"
+  },
+  {
+    "id": "closer-wild-02",
+    "text": "{name}, describe in a whisper how you would like your next date night to end. Keep it romantic, not graphic.",
+    "category": "closer",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "mild_suggestive",
+    "pose": "whisper"
+  },
+  {
+    "id": "closer-wild-03",
+    "text": "{name}, give {other} a full back massage over a T-shirt, with slow, steady strokes.",
+    "category": "closer",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "mild_suggestive",
+    "timerSeconds": 120,
+    "pose": "massage"
+  },
+  {
+    "id": "closer-wild-04",
+    "text": "Blindfold {other}. {name} feeds them three treats from the kitchen and they guess each one.",
+    "category": "closer",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "mild_suggestive",
+    "pose": "feed"
+  },
+  {
+    "id": "closer-wild-05",
+    "text": "{name}, kiss {other} like it is the last scene of a romance movie.",
+    "category": "closer",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "mild_suggestive",
+    "pose": "slow_dance"
+  },
+  {
+    "id": "closer-wild-06",
+    "text": "{name}, what is your favourite memory of a really romantic night together? Keep the details PG-13.",
+    "category": "closer",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "mild_suggestive",
+    "pose": "talk"
+  },
+  {
+    "id": "closer-wild-07",
+    "text": "{name}, give {other} a trail of three kisses from the wrist to the shoulder.",
+    "category": "closer",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "mild_suggestive",
+    "pose": "hand_kiss"
+  },
+  {
+    "id": "closer-wild-08",
+    "text": "{name}, sit on {other}'s lap and tell them what you are planning for their next birthday.",
+    "category": "closer",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "mild_suggestive",
+    "pose": "cuddle"
+  },
+  {
+    "id": "closer-wild-09",
+    "text": "Eyes closed. {name} uses only fingertips to trace {other}'s face, then says what they love most about it.",
+    "category": "closer",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "mild_suggestive",
+    "timerSeconds": 45,
+    "pose": "hand_touch"
+  },
+  {
+    "id": "closer-wild-10",
+    "text": "{name}, tell {other} the most attractive thing they did today without realising it.",
+    "category": "closer",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "mild_suggestive",
+    "pose": "talk"
+  },
+  {
+    "id": "closer-wild-11",
+    "text": "{name}, pick a song and give {other} a playful, flirty dance just for them. Clothes stay on.",
+    "category": "closer",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "mild_suggestive",
+    "timerSeconds": 60,
+    "pose": "dance_solo"
+  },
+  {
+    "id": "closer-wild-12",
+    "text": "{name}, let {other} choose one place to be kissed: hand, cheek, forehead, neck or lips.",
+    "category": "closer",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "mild_suggestive",
+    "pose": "kiss_cheek"
+  },
+  {
+    "id": "closer-wild-13",
+    "text": "Hold each other close, cheek to cheek, and whisper one wish for your future together.",
+    "category": "closer",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "mild_suggestive",
+    "timerSeconds": 45,
+    "pose": "foreheads"
+  },
+  {
+    "id": "closer-wild-14",
+    "text": "{name}, describe your ideal getaway with {other}: where, what you wear to dinner, and how you spend the morning after.",
+    "category": "closer",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "mild_suggestive",
+    "pose": "talk"
+  },
+  {
+    "id": "closer-wild-15",
+    "text": "{name}, give {other} a kiss that lasts exactly as long as the timer.",
+    "category": "closer",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "mild_suggestive",
+    "timerSeconds": 10,
+    "pose": "foreheads"
+  },
+  {
+    "id": "closer-wild-16",
+    "text": "{name}, what is one thing about your chemistry with {other} that still surprises you?",
+    "category": "closer",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "mild_suggestive",
+    "pose": "talk"
+  },
+  {
+    "id": "closer-wild-17",
+    "text": "{name}, write a flirty secret message on paper, fold it, and hand it to {other} to read later tonight.",
+    "category": "closer",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "mild_suggestive",
+    "pose": "talk"
+  },
+  {
+    "id": "closer-wild-18",
+    "text": "{name}, pull {other} close and say the cheesiest pickup line you know with total confidence.",
+    "category": "closer",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "mild_suggestive",
+    "pose": "slow_dance"
+  },
+  {
+    "id": "closer-wild-19",
+    "text": "{name}, give {other} a slow scalp massage until they are totally relaxed.",
+    "category": "closer",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "mild_suggestive",
+    "timerSeconds": 90,
+    "pose": "massage"
+  },
+  {
+    "id": "closer-wild-20",
+    "text": "Check-in: {name}, ask {other} how they are feeling right now and whether to keep the heat or turn it down. Either answer is great.",
+    "category": "closer",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "mild_suggestive",
+    "pose": "talk"
+  },
+  {
+    "id": "knowme-001",
+    "text": "What is {name}'s go-to comfort food after a long day?",
+    "category": "knowme",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "knowme-002",
+    "text": "Which emoji does {name} send the most?",
+    "category": "knowme",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "knowme-003",
+    "text": "What would {name} order first at a new café?",
+    "category": "knowme",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "knowme-004",
+    "text": "What is {name}'s dream holiday destination?",
+    "category": "knowme",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "knowme-005",
+    "text": "Which season does {name} love most?",
+    "category": "knowme",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "knowme-006",
+    "text": "What is {name}'s all-time favourite movie?",
+    "category": "knowme",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "knowme-007",
+    "text": "Is {name} a morning person or a night owl?",
+    "category": "knowme",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "knowme-008",
+    "text": "What song would {name} pick for karaoke?",
+    "category": "knowme",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "knowme-009",
+    "text": "What is {name}'s biggest pet peeve?",
+    "category": "knowme",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "knowme-010",
+    "text": "Which superpower would {name} choose?",
+    "category": "knowme",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "knowme-011",
+    "text": "What snack is {name} most likely to hide from everyone?",
+    "category": "knowme",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "knowme-012",
+    "text": "What did {name} want to be when they grew up?",
+    "category": "knowme",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "knowme-013",
+    "text": "Which app does {name} open first every morning?",
+    "category": "knowme",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "knowme-014",
+    "text": "Dogs, cats or neither: what does {name} pick?",
+    "category": "knowme",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "knowme-015",
+    "text": "What is the one thing {name} can't leave the house without?",
+    "category": "knowme",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "knowme-016",
+    "text": "Who was {name}'s first celebrity crush?",
+    "category": "knowme",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "knowme-017",
+    "text": "What is {name}'s most-used excuse to cancel plans?",
+    "category": "knowme",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "knowme-018",
+    "text": "What is the most money {name} has wasted on one thing?",
+    "category": "knowme",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "knowme-019",
+    "text": "What does {name} secretly think is their best feature?",
+    "category": "knowme",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "knowme-020",
+    "text": "What is {name}'s biggest red flag in a date?",
+    "category": "knowme",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "knowme-021",
+    "text": "Which person in this room would {name} call first in an emergency?",
+    "category": "knowme",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "knowme-022",
+    "text": "What is the longest {name} has gone without replying to a message on purpose?",
+    "category": "knowme",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "knowme-023",
+    "text": "What is {name}'s guilty-pleasure TV show?",
+    "category": "knowme",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "knowme-024",
+    "text": "What would {name} do with one totally free, phone-free day?",
+    "category": "knowme",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "knowme-025",
+    "text": "Which old habit is {name} most embarrassed about?",
+    "category": "knowme",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "knowme-026",
+    "text": "How many unread messages does {name} have right now: under 10, 10 to 100, or more?",
+    "category": "knowme",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "knowme-027",
+    "text": "What is {name}'s ideal first date?",
+    "category": "knowme",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "knowme-028",
+    "text": "What lie has {name} told most often?",
+    "category": "knowme",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "knowme-029",
+    "text": "Which of {name}'s friends knows the most secrets about them?",
+    "category": "knowme",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "knowme-030",
+    "text": "What would {name} rate their own cooking out of 10?",
+    "category": "knowme",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "knowme-031",
+    "text": "What is the most rebellious thing {name} did as a teenager?",
+    "category": "knowme",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "knowme-032",
+    "text": "Who in this room does {name} think would survive longest in a zombie movie?",
+    "category": "knowme",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "knowme-033",
+    "text": "What is the most awkward place {name} has fallen asleep?",
+    "category": "knowme",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "knowme-034",
+    "text": "What is {name}'s biggest turn-off?",
+    "category": "knowme",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "knowme-035",
+    "text": "How many times has {name} been in love?",
+    "category": "knowme",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "knowme-036",
+    "text": "What is the craziest thing {name} has done for a crush?",
+    "category": "knowme",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "knowme-037",
+    "text": "Which rule would {name} break if they knew they'd never get caught?",
+    "category": "knowme",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "knowme-038",
+    "text": "What would {name}'s friends say is their worst habit?",
+    "category": "knowme",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "knowme-039",
+    "text": "What is the boldest message {name} has ever sent?",
+    "category": "knowme",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "knowme-040",
+    "text": "Who in this room would {name} trust with their phone unlocked?",
+    "category": "knowme",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "knowme-041",
+    "text": "What is the latest {name} has ever stayed out?",
+    "category": "knowme",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "knowme-042",
+    "text": "What is {name}'s secret talent nobody here knows about?",
+    "category": "knowme",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "knowme-043",
+    "text": "Which past decision would {name} most like to undo?",
+    "category": "knowme",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "knowme-044",
+    "text": "What is the most spontaneous trip or plan {name} has ever said yes to?",
+    "category": "knowme",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "knowme-045",
+    "text": "What compliment would make {name} blush the most?",
+    "category": "knowme",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "tot-chill-01",
+    "text": "Beach or Mountains?",
+    "category": "tot",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe",
+    "options": [
+      "Beach",
+      "Mountains"
+    ],
+    "pickA": 54
+  },
+  {
+    "id": "tot-chill-02",
+    "text": "Tea or Coffee?",
+    "category": "tot",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe",
+    "options": [
+      "Tea",
+      "Coffee"
+    ],
+    "pickA": 47
+  },
+  {
+    "id": "tot-chill-03",
+    "text": "Pizza or Burgers?",
+    "category": "tot",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe",
+    "options": [
+      "Pizza",
+      "Burgers"
+    ],
+    "pickA": 61
+  },
+  {
+    "id": "tot-chill-04",
+    "text": "Morning person or Night owl?",
+    "category": "tot",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe",
+    "options": [
+      "Morning person",
+      "Night owl"
+    ],
+    "pickA": 38
+  },
+  {
+    "id": "tot-chill-05",
+    "text": "Cats or Dogs?",
+    "category": "tot",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe",
+    "options": [
+      "Cats",
+      "Dogs"
+    ],
+    "pickA": 41
+  },
+  {
+    "id": "tot-chill-06",
+    "text": "Sweet or Salty?",
+    "category": "tot",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe",
+    "options": [
+      "Sweet",
+      "Salty"
+    ],
+    "pickA": 52
+  },
+  {
+    "id": "tot-chill-07",
+    "text": "Texting or Calling?",
+    "category": "tot",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe",
+    "options": [
+      "Texting",
+      "Calling"
+    ],
+    "pickA": 73
+  },
+  {
+    "id": "tot-chill-08",
+    "text": "Movies at home or Cinema?",
+    "category": "tot",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe",
+    "options": [
+      "Movies at home",
+      "Cinema"
+    ],
+    "pickA": 58
+  },
+  {
+    "id": "tot-chill-09",
+    "text": "Summer or Winter?",
+    "category": "tot",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe",
+    "options": [
+      "Summer",
+      "Winter"
+    ],
+    "pickA": 49
+  },
+  {
+    "id": "tot-chill-10",
+    "text": "Books or Podcasts?",
+    "category": "tot",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe",
+    "options": [
+      "Books",
+      "Podcasts"
+    ],
+    "pickA": 44
+  },
+  {
+    "id": "tot-chill-11",
+    "text": "Road trip or Flight?",
+    "category": "tot",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe",
+    "options": [
+      "Road trip",
+      "Flight"
+    ],
+    "pickA": 46
+  },
+  {
+    "id": "tot-chill-12",
+    "text": "Sunrise or Sunset?",
+    "category": "tot",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe",
+    "options": [
+      "Sunrise",
+      "Sunset"
+    ],
+    "pickA": 29
+  },
+  {
+    "id": "tot-chill-13",
+    "text": "Pancakes or Waffles?",
+    "category": "tot",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe",
+    "options": [
+      "Pancakes",
+      "Waffles"
+    ],
+    "pickA": 55
+  },
+  {
+    "id": "tot-chill-14",
+    "text": "City break or Countryside?",
+    "category": "tot",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe",
+    "options": [
+      "City break",
+      "Countryside"
+    ],
+    "pickA": 51
+  },
+  {
+    "id": "tot-chill-15",
+    "text": "Cook at home or Order in?",
+    "category": "tot",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe",
+    "options": [
+      "Cook at home",
+      "Order in"
+    ],
+    "pickA": 43
+  },
+  {
+    "id": "charades-chill-01",
+    "text": "Act out: brushing a crocodile's teeth",
+    "category": "charades",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe",
+    "timerSeconds": 60
+  },
+  {
+    "id": "charades-chill-02",
+    "text": "Act out: a penguin on ice skates",
+    "category": "charades",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe",
+    "timerSeconds": 60
+  },
+  {
+    "id": "charades-chill-03",
+    "text": "Act out: making pancakes",
+    "category": "charades",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe",
+    "timerSeconds": 60
+  },
+  {
+    "id": "charades-chill-04",
+    "text": "Act out: a superhero who is afraid of heights",
+    "category": "charades",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe",
+    "timerSeconds": 60
+  },
+  {
+    "id": "charades-chill-05",
+    "text": "Act out: walking a very stubborn dog",
+    "category": "charades",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe",
+    "timerSeconds": 60
+  },
+  {
+    "id": "charades-chill-06",
+    "text": "Act out: a robot learning to dance",
+    "category": "charades",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe",
+    "timerSeconds": 60
+  },
+  {
+    "id": "charades-chill-07",
+    "text": "Act out: opening a gift you hate",
+    "category": "charades",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe",
+    "timerSeconds": 60
+  },
+  {
+    "id": "charades-chill-08",
+    "text": "Act out: a chef in a tiny kitchen",
+    "category": "charades",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe",
+    "timerSeconds": 60
+  },
+  {
+    "id": "charades-chill-09",
+    "text": "Act out: riding a roller coaster",
+    "category": "charades",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe",
+    "timerSeconds": 60
+  },
+  {
+    "id": "charades-chill-10",
+    "text": "Act out: a tourist lost without a map",
+    "category": "charades",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe",
+    "timerSeconds": 60
+  },
+  {
+    "id": "bingo-chill-01",
+    "text": "Cooked a meal together",
+    "category": "bingo",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "bingo-chill-02",
+    "text": "Have a song that is \"ours\"",
+    "category": "bingo",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "bingo-chill-03",
+    "text": "Binge-watched a whole series",
+    "category": "bingo",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "bingo-chill-04",
+    "text": "Had a picnic",
+    "category": "bingo",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "bingo-chill-05",
+    "text": "Laughed until we cried",
+    "category": "bingo",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "bingo-chill-06",
+    "text": "Taken a road trip",
+    "category": "bingo",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "bingo-chill-07",
+    "text": "Have an inside joke",
+    "category": "bingo",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "bingo-chill-08",
+    "text": "Fallen asleep on a video call",
+    "category": "bingo",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "bingo-chill-09",
+    "text": "Shared dessert",
+    "category": "bingo",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "bingo-chill-10",
+    "text": "Met each other's friends",
+    "category": "bingo",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "bingo-chill-11",
+    "text": "Done a puzzle together",
+    "category": "bingo",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "bingo-chill-12",
+    "text": "Matched outfits by accident",
+    "category": "bingo",
+    "intensity": "chill",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "tot-bold-01",
+    "text": "First date at dinner or First date at a bar?",
+    "category": "tot",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe",
+    "options": [
+      "First date at dinner",
+      "First date at a bar"
+    ],
+    "pickA": 57
+  },
+  {
+    "id": "tot-bold-02",
+    "text": "Slide into DMs or Ask in person?",
+    "category": "tot",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe",
+    "options": [
+      "Slide into DMs",
+      "Ask in person"
+    ],
+    "pickA": 34
+  },
+  {
+    "id": "tot-bold-03",
+    "text": "Big wedding or Tiny wedding?",
+    "category": "tot",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe",
+    "options": [
+      "Big wedding",
+      "Tiny wedding"
+    ],
+    "pickA": 39
+  },
+  {
+    "id": "tot-bold-04",
+    "text": "Read their texts or Never know?",
+    "category": "tot",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe",
+    "options": [
+      "Read their texts",
+      "Never know"
+    ],
+    "pickA": 45
+  },
+  {
+    "id": "tot-bold-05",
+    "text": "Matching outfits or Never?",
+    "category": "tot",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe",
+    "options": [
+      "Matching outfits",
+      "Never"
+    ],
+    "pickA": 21
+  },
+  {
+    "id": "tot-bold-06",
+    "text": "Ex as a friend or Ex as a stranger?",
+    "category": "tot",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe",
+    "options": [
+      "Ex as a friend",
+      "Ex as a stranger"
+    ],
+    "pickA": 37
+  },
+  {
+    "id": "tot-bold-07",
+    "text": "Surprise party for you or No fuss birthday?",
+    "category": "tot",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe",
+    "options": [
+      "Surprise party for you",
+      "No fuss birthday"
+    ],
+    "pickA": 42
+  },
+  {
+    "id": "tot-bold-08",
+    "text": "Spontaneous trip or Planned trip?",
+    "category": "tot",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe",
+    "options": [
+      "Spontaneous trip",
+      "Planned trip"
+    ],
+    "pickA": 59
+  },
+  {
+    "id": "tot-bold-09",
+    "text": "Cuddle or Personal space?",
+    "category": "tot",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe",
+    "options": [
+      "Cuddle",
+      "Personal space"
+    ],
+    "pickA": 64
+  },
+  {
+    "id": "tot-bold-10",
+    "text": "Love letter or Love song?",
+    "category": "tot",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe",
+    "options": [
+      "Love letter",
+      "Love song"
+    ],
+    "pickA": 56
+  },
+  {
+    "id": "tot-bold-11",
+    "text": "Dance badly or Sing badly?",
+    "category": "tot",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe",
+    "options": [
+      "Dance badly",
+      "Sing badly"
+    ],
+    "pickA": 52
+  },
+  {
+    "id": "tot-bold-12",
+    "text": "Lose your phone or Lose your wallet?",
+    "category": "tot",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe",
+    "options": [
+      "Lose your phone",
+      "Lose your wallet"
+    ],
+    "pickA": 33
+  },
+  {
+    "id": "tot-bold-13",
+    "text": "Honest feedback or White lies?",
+    "category": "tot",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe",
+    "options": [
+      "Honest feedback",
+      "White lies"
+    ],
+    "pickA": 68
+  },
+  {
+    "id": "tot-bold-14",
+    "text": "Double date or Solo date?",
+    "category": "tot",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe",
+    "options": [
+      "Double date",
+      "Solo date"
+    ],
+    "pickA": 36
+  },
+  {
+    "id": "tot-bold-15",
+    "text": "Shared playlist or Separate playlists?",
+    "category": "tot",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe",
+    "options": [
+      "Shared playlist",
+      "Separate playlists"
+    ],
+    "pickA": 62
+  },
+  {
+    "id": "charades-bold-01",
+    "text": "Act out: your morning routine in fast forward",
+    "category": "charades",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe",
+    "timerSeconds": 60
+  },
+  {
+    "id": "charades-bold-02",
+    "text": "Act out: the worst haircut ever",
+    "category": "charades",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe",
+    "timerSeconds": 60
+  },
+  {
+    "id": "charades-bold-03",
+    "text": "Act out: a dramatic soap opera slap",
+    "category": "charades",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe",
+    "timerSeconds": 60
+  },
+  {
+    "id": "charades-bold-04",
+    "text": "Act out: trying on jeans that are too tight",
+    "category": "charades",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe",
+    "timerSeconds": 60
+  },
+  {
+    "id": "charades-bold-05",
+    "text": "Act out: a cat knocking things off a table",
+    "category": "charades",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe",
+    "timerSeconds": 60
+  },
+  {
+    "id": "charades-bold-06",
+    "text": "Act out: a famous movie scene",
+    "category": "charades",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe",
+    "timerSeconds": 60
+  },
+  {
+    "id": "charades-bold-07",
+    "text": "Act out: a job interview going badly",
+    "category": "charades",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe",
+    "timerSeconds": 60
+  },
+  {
+    "id": "charades-bold-08",
+    "text": "Act out: stepping on a toy in the dark",
+    "category": "charades",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe",
+    "timerSeconds": 60
+  },
+  {
+    "id": "charades-bold-09",
+    "text": "Act out: a celebrity on the red carpet",
+    "category": "charades",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe",
+    "timerSeconds": 60
+  },
+  {
+    "id": "charades-bold-10",
+    "text": "Act out: your best dance move",
+    "category": "charades",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe",
+    "timerSeconds": 60
+  },
+  {
+    "id": "bingo-bold-01",
+    "text": "Said \"I love you\" first (one of us)",
+    "category": "bingo",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "bingo-bold-02",
+    "text": "Had our first fight",
+    "category": "bingo",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "bingo-bold-03",
+    "text": "Met each other's parents",
+    "category": "bingo",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "bingo-bold-04",
+    "text": "Stayed up talking till sunrise",
+    "category": "bingo",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "bingo-bold-05",
+    "text": "Planned a surprise",
+    "category": "bingo",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "bingo-bold-06",
+    "text": "Danced in the kitchen",
+    "category": "bingo",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "bingo-bold-07",
+    "text": "Written a love note",
+    "category": "bingo",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "bingo-bold-08",
+    "text": "Cried in front of each other",
+    "category": "bingo",
+    "intensity": "bold",
+    "language": "en",
+    "safety": "safe"
+  },
+  {
+    "id": "tot-wild-01",
+    "text": "Kiss on the first date or Wait?",
+    "category": "tot",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "mild_suggestive",
+    "options": [
+      "Kiss on the first date",
+      "Wait"
+    ],
+    "pickA": 48
+  },
+  {
+    "id": "tot-wild-02",
+    "text": "Midnight swim or Midnight drive?",
+    "category": "tot",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "mild_suggestive",
+    "options": [
+      "Midnight swim",
+      "Midnight drive"
+    ],
+    "pickA": 35
+  },
+  {
+    "id": "tot-wild-03",
+    "text": "Flirty texts or Flirty looks?",
+    "category": "tot",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "mild_suggestive",
+    "options": [
+      "Flirty texts",
+      "Flirty looks"
+    ],
+    "pickA": 44
+  },
+  {
+    "id": "tot-wild-04",
+    "text": "Dance on a table or Karaoke solo?",
+    "category": "tot",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "mild_suggestive",
+    "options": [
+      "Dance on a table",
+      "Karaoke solo"
+    ],
+    "pickA": 41
+  },
+  {
+    "id": "tot-wild-05",
+    "text": "Truth all night or Dares all night?",
+    "category": "tot",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "mild_suggestive",
+    "options": [
+      "Truth all night",
+      "Dares all night"
+    ],
+    "pickA": 53
+  },
+  {
+    "id": "tot-wild-06",
+    "text": "Tell your crush now or Take it to the grave?",
+    "category": "tot",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "mild_suggestive",
+    "options": [
+      "Tell your crush now",
+      "Take it to the grave"
+    ],
+    "pickA": 27
+  },
+  {
+    "id": "tot-wild-07",
+    "text": "Morning kisses or Goodnight kisses?",
+    "category": "tot",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "mild_suggestive",
+    "options": [
+      "Morning kisses",
+      "Goodnight kisses"
+    ],
+    "pickA": 46
+  },
+  {
+    "id": "tot-wild-08",
+    "text": "Get a tattoo tonight or Dye your hair tonight?",
+    "category": "tot",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "mild_suggestive",
+    "options": [
+      "Get a tattoo tonight",
+      "Dye your hair tonight"
+    ],
+    "pickA": 38
+  },
+  {
+    "id": "tot-wild-09",
+    "text": "Blind date or Dating app?",
+    "category": "tot",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "mild_suggestive",
+    "options": [
+      "Blind date",
+      "Dating app"
+    ],
+    "pickA": 32
+  },
+  {
+    "id": "tot-wild-10",
+    "text": "Read your old texts out loud or Show your camera roll?",
+    "category": "tot",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "mild_suggestive",
+    "options": [
+      "Read your old texts out loud",
+      "Show your camera roll"
+    ],
+    "pickA": 40
+  },
+  {
+    "id": "tot-wild-11",
+    "text": "Spin the bottle or Seven minutes of truth?",
+    "category": "tot",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "mild_suggestive",
+    "options": [
+      "Spin the bottle",
+      "Seven minutes of truth"
+    ],
+    "pickA": 43
+  },
+  {
+    "id": "tot-wild-12",
+    "text": "Lips or Neck?",
+    "category": "tot",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "mild_suggestive",
+    "options": [
+      "Lips",
+      "Neck"
+    ],
+    "pickA": 51
+  },
+  {
+    "id": "tot-wild-13",
+    "text": "Slow dance or Wild dance?",
+    "category": "tot",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "mild_suggestive",
+    "options": [
+      "Slow dance",
+      "Wild dance"
+    ],
+    "pickA": 58
+  },
+  {
+    "id": "tot-wild-14",
+    "text": "Hot sauce shot or Lemon shot?",
+    "category": "tot",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "mild_suggestive",
+    "options": [
+      "Hot sauce shot",
+      "Lemon shot"
+    ],
+    "pickA": 47
+  },
+  {
+    "id": "tot-wild-15",
+    "text": "Confess a crush or Confess a secret?",
+    "category": "tot",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "mild_suggestive",
+    "options": [
+      "Confess a crush",
+      "Confess a secret"
+    ],
+    "pickA": 39
+  },
+  {
+    "id": "charades-wild-01",
+    "text": "Act out: a terrible first date",
+    "category": "charades",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "mild_suggestive",
+    "timerSeconds": 60
+  },
+  {
+    "id": "charades-wild-02",
+    "text": "Act out: flirting at a party",
+    "category": "charades",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "mild_suggestive",
+    "timerSeconds": 60
+  },
+  {
+    "id": "charades-wild-03",
+    "text": "Act out: the most awkward hug",
+    "category": "charades",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "mild_suggestive",
+    "timerSeconds": 60
+  },
+  {
+    "id": "charades-wild-04",
+    "text": "Act out: getting caught singing in the shower",
+    "category": "charades",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "mild_suggestive",
+    "timerSeconds": 60
+  },
+  {
+    "id": "charades-wild-05",
+    "text": "Act out: a breakup by text, in real life",
+    "category": "charades",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "mild_suggestive",
+    "timerSeconds": 60
+  },
+  {
+    "id": "charades-wild-06",
+    "text": "Act out: meeting your crush's parents",
+    "category": "charades",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "mild_suggestive",
+    "timerSeconds": 60
+  },
+  {
+    "id": "charades-wild-07",
+    "text": "Act out: a cheesy romance movie kiss, on your own hand",
+    "category": "charades",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "mild_suggestive",
+    "timerSeconds": 60
+  },
+  {
+    "id": "charades-wild-08",
+    "text": "Act out: waking up after a big party",
+    "category": "charades",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "mild_suggestive",
+    "timerSeconds": 60
+  },
+  {
+    "id": "charades-wild-09",
+    "text": "Act out: a love song music video",
+    "category": "charades",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "mild_suggestive",
+    "timerSeconds": 60
+  },
+  {
+    "id": "charades-wild-10",
+    "text": "Act out: trying to look cool and failing",
+    "category": "charades",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "mild_suggestive",
+    "timerSeconds": 60
+  },
+  {
+    "id": "bingo-wild-01",
+    "text": "Kissed in the rain",
+    "category": "bingo",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "mild_suggestive"
+  },
+  {
+    "id": "bingo-wild-02",
+    "text": "Stolen a kiss in public",
+    "category": "bingo",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "mild_suggestive"
+  },
+  {
+    "id": "bingo-wild-03",
+    "text": "Had a secret date night in",
+    "category": "bingo",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "mild_suggestive"
+  },
+  {
+    "id": "bingo-wild-04",
+    "text": "Skipped plans to stay in together",
+    "category": "bingo",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "mild_suggestive"
+  },
+  {
+    "id": "bingo-wild-05",
+    "text": "Sent a flirty text at work",
+    "category": "bingo",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "mild_suggestive"
+  },
+  {
+    "id": "bingo-wild-06",
+    "text": "Slow danced with no music",
+    "category": "bingo",
+    "intensity": "wild",
+    "language": "en",
+    "safety": "mild_suggestive"
+  }
+]

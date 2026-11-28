@@ -1,0 +1,8 @@
+<resources>
+    <!-- Light launch theme. values-night holds the dark one; the app switches to the player's choice once it starts. -->
+    <style name="Theme.AfterHours" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#F6F2EC</item>
+        <item name="android:statusBarColor">#F6F2EC</item>
+        <item name="android:navigationBarColor">#F6F2EC</item>
+    </style>
+</resources>
